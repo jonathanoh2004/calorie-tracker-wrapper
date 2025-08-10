@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calorie Tracker</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 40px;
+            max-width: 600px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            margin-top: 15px;
+        }
+
+        h1, h2, h3 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>AI Calorie Estimator</h1>
+
+    <form method="POST">
+        <label for="meal">What did you eat?</label><br>
+        <input type="text" name="meal" placeholder="e.g. chicken sandwich" required><br><br>
+
+        <label for="portion">Portion (optional)</label><br>
+        <input type="text" name="portion" placeholder="e.g. 1 cup, 200g"><br><br>
+
+        <input type="submit" value="Estimate Calories">
+    </form>
+
+    {% if calories %}
+        <h2>✅ Estimated Calories: {{ calories }} kcal</h2>
+    {% endif %}
+
+    <h3>📊 Total Calories Today: {{ total_today }} kcal</h3>
+</body>
+</html>

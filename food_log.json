@@ -1,0 +1,24 @@
+[
+    {
+        "timestamp": "2025-08-06T21:48:40.138611",
+        "meal": "one pack of shin ramen black",
+        "estimated_calories": 550
+    },
+    {
+        "timestamp": "2025-08-06T21:50:17.526799",
+        "meal": "5 dino nuggets",
+        "estimated_calories": 200
+    },
+    {
+        "timestamp": "2025-08-07T22:01:17.537545",
+        "meal": "shin ramen black",
+        "portion": null,
+        "estimated_calories": 560
+    },
+    {
+        "timestamp": "2025-08-07T22:01:29.465119",
+        "meal": "captain crunch",
+        "portion": null,
+        "estimated_calories": 800
+    }
+]
